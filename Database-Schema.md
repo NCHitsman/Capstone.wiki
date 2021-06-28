@@ -1,1 +1,1 @@
-![DBSchema](https://imgur.com/a/bQYnMYZ)
+![DBSchema](https://cdn.discordapp.com/attachments/405873849146540052/859182004510654494/in_progress_db_schema_captsone.PNG)
